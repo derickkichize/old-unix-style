@@ -40,4 +40,4 @@ The repository will grow as new ideas, experiments and implementations emerge.
 
 ## License
 
-To be defined.# FIRST COMMIT
+To be defined.
